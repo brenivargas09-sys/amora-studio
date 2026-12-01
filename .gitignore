@@ -1,0 +1,22 @@
+# Herramientas locales (cloudflared.exe ~53 MB)
+.herramientas/
+
+# Respaldos y archivos temporales de Word
+.respaldo-*/
+~$*.docx
+*.tmp
+
+# Documentos y notas locales (no se publican)
+*.docx
+*.txt
+LEEME-ACCESO-PANELES.md
+
+# Configuración y secretos
+.env
+.env.*
+*.local
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
