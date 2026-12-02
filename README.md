@@ -42,8 +42,7 @@ AMORE/
 ├── musica/                  Audio para las invitaciones
 ├── icons/                   Iconos de la PWA
 ├── tienda/                  Adornos del catálogo
-├── publica/                 Versión pública de la invitación
-└── ejemplo-boda/            Ejemplo de invitación
+└── publica/                 Versión pública de la invitación
 ```
 
 ## Uso local
