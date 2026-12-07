@@ -4589,7 +4589,7 @@ function recortar(texto, max) {
 /* Dirección ACTUAL de la invitación pública. La escribe el lanzador
    (.herramientas/arrancar-publicacion.bat) cada vez que arranca el túnel,
    así el QR siempre apunta a la que está viva aunque cambie la dirección. */
-let urlPublicaActual = 'https://effervescent-conkies-7809e9.netlify.app/';
+let urlPublicaActual = 'https://brenivargas09-sys.github.io/amora-studio/';
 
 function cargarUrlPublica() {
   /* Prioriza la URL pública del túnel/hosting configurada por el estudio.

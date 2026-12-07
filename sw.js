@@ -1,5 +1,5 @@
 /* AMORA STUDIO · PWA OFFLINE-FIRST */
-const CACHE_NAME = 'amora-studio-cache-v61';
+const CACHE_NAME = 'amora-studio-cache-v62';
 const SHELL = [
   './', './index.html', './styles.css', './dispositivo.css', './app.js', './dispositivo.js', './qrcode.js', './amora-integral.js', './manifest.json',
   './invitacion.html', './invitacion.js', './music-player.js', './musica/piano-romantico.wav', './musica/vals-de-amor.wav', './musica/suave-recuerdo.wav', './musica/te-esperaba.m4a', './musica/todo-cambio.m4a', './musica/que-mas-puedo-pedir.m4a', './musica/banda-ms-solo-con-verte.mp4', './publica/index.html',
