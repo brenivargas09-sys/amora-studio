@@ -1,0 +1,179 @@
+/* ============================================================================
+   AMORA STUDIO — Integración con funciones del dispositivo
+   Estilos del panel "Funciones del dispositivo" de la portada.
+   ============================================================================ */
+
+.dispositivo__rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.disp-tarjeta {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--sombra);
+}
+
+.disp-tarjeta__cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.disp-tarjeta h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  letter-spacing: .01em;
+  color: var(--tinta);
+}
+
+.disp-tarjeta p {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: .92rem;
+  line-height: 1.5;
+}
+
+.disp-badge {
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--panel-2);
+  color: var(--tinta-suave);
+  border: 1px solid var(--borde);
+  white-space: nowrap;
+}
+
+.disp-badge--ok {
+  background: rgba(75, 138, 103, .14);
+  color: var(--verde);
+  border-color: rgba(75, 138, 103, .35);
+}
+
+.disp-badge--no {
+  background: rgba(192, 82, 82, .12);
+  color: var(--rojo);
+  border-color: rgba(192, 82, 82, .32);
+}
+
+.disp-badge--aviso {
+  background: rgba(179, 127, 42, .15);
+  color: var(--ambar);
+  border-color: rgba(179, 127, 42, .38);
+}
+
+.disp-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* Los botones ocultos deben permanecer ocultos aunque .boton fije display. */
+.disp-tarjeta [hidden] {
+  display: none !important;
+}
+
+.disp-salida {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: .82rem;
+  line-height: 1.5;
+  white-space: pre-line;
+  background: var(--panel-2);
+  border: 1px dashed var(--borde);
+  border-radius: var(--radio-suave);
+  padding: 10px 12px;
+  color: var(--tinta);
+  word-break: break-word;
+}
+
+.disp-datos {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 14px;
+  margin: 0;
+  font-size: .9rem;
+}
+
+.disp-datos dt {
+  color: var(--tinta-suave);
+}
+
+.disp-datos dd {
+  margin: 0;
+  color: var(--tinta);
+  font-weight: 600;
+  text-align: right;
+}
+
+.disp-camara {
+  display: none;
+  position: relative;
+  background: #14100f;
+  border-radius: var(--radio-suave);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.disp-camara.activa {
+  display: block;
+}
+
+.disp-camara video,
+.disp-camara img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.disp-camara img {
+  display: none;
+}
+
+.disp-camara--foto video {
+  display: none;
+}
+
+.disp-camara--foto img {
+  display: block;
+}
+
+.disp-nota {
+  font-size: .78rem;
+  color: var(--tinta-suave);
+}
+
+.disp-nota--ayuda {
+  background: rgba(192, 82, 82, .08);
+  border: 1px solid rgba(192, 82, 82, .28);
+  border-radius: var(--radio-suave);
+  padding: 10px 12px;
+  color: var(--tinta);
+}
+
+.disp-nota--ayuda strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--rojo);
+}
+
+.disp-nota--ayuda ol {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}

@@ -14,6 +14,7 @@ experiencia.
 - **Álbumes de fotos** por momentos, presentación automática y visor.
 - **Muro de mensajes**, libro de fechas y cápsula del tiempo.
 - **Reproductor de música** para la invitación.
+- **Funciones del dispositivo**: ubicación GPS, cámara, notificaciones, vibración, compartir y estado del equipo.
 - **Área de clientes**: registro, inicio de sesión, panel, solicitudes y notificaciones.
 - **Panel de administración**: dashboard, solicitudes, clientes y catálogo.
 - **Modo sin conexión** mediante service worker y cola de solicitudes offline.

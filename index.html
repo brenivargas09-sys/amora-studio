@@ -6,10 +6,15 @@
   <title>AMORA STUDIO | Bodas, diseño y experiencias memorables</title>
   <meta name="description" content="AMORA STUDIO crea experiencias para bodas: planeación, diseño, decoración y recuerdos digitales. Momentos únicos, recuerdos eternos.">
   <meta name="theme-color" content="#352a35">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="AMORA STUDIO">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dispositivo.css">
   <noscript><style>.splash-amora{display:none!important}</style></noscript>
 
   <script>
@@ -210,6 +215,7 @@
         <a href="#carta">Invitación</a>
         <a href="#capsula">Cápsula del tiempo</a>
         <a href="#ubicacion">Ubicación</a>
+        <a href="#dispositivo">Dispositivo</a>
       </div>
 
       <div class="nav-herramientas">
@@ -1027,6 +1033,121 @@
       </div>
     </section>
 
+    <!-- ================================================================
+         09 · FUNCIONES DEL DISPOSITIVO · APIs del navegador
+         ================================================================ -->
+    <section class="hoja dispositivo" id="dispositivo" aria-labelledby="tituloDispositivo">
+      <div class="titulo-seccion">
+        <span class="linea" aria-hidden="true"></span>
+        <h2 id="tituloDispositivo">Funciones del dispositivo</h2>
+        <span class="linea" aria-hidden="true"></span>
+      </div>
+
+      <p class="aviso">
+        AMORA STUDIO aprovecha las capacidades de tu dispositivo desde el navegador:
+        ubicación, cámara, notificaciones, vibración, compartir y estado del equipo.
+        Cada función solicita tu permiso antes de activarse y te indica si está
+        disponible en este dispositivo.
+      </p>
+
+      <div class="dispositivo__rejilla">
+
+        <article class="disp-tarjeta">
+          <div class="disp-tarjeta__cabecera">
+            <h3>Ubicación GPS</h3>
+            <span class="disp-badge" id="dispUbiBadge">Comprobando…</span>
+          </div>
+          <p>Obtén tu posición actual con la geolocalización del dispositivo y abre la ruta al estudio en el mapa.</p>
+          <div class="disp-salida" id="dispUbiSalida" hidden></div>
+          <div class="disp-acciones">
+            <button class="boton boton--relleno" id="dispUbiBoton" type="button">Obtener mi ubicación</button>
+            <a class="boton" id="dispUbiMapa" href="https://maps.app.goo.gl/X2Uw1DumbLFZehBs5?g_st=aw" target="_blank" rel="noopener noreferrer" hidden>Ver ruta</a>
+          </div>
+        </article>
+
+        <article class="disp-tarjeta">
+          <div class="disp-tarjeta__cabecera">
+            <h3>Cámara</h3>
+            <span class="disp-badge" id="dispCamBadge">Comprobando…</span>
+          </div>
+          <p>Activa la cámara del dispositivo, captura una fotografía y descárgala en tu equipo.</p>
+          <div class="disp-camara" id="dispCamara">
+            <video id="dispCamaraVideo" playsinline muted autoplay></video>
+            <img id="dispCamaraImagen" alt="Fotografía capturada con la cámara del dispositivo">
+          </div>
+          <div class="disp-salida" id="dispCamSalida" hidden></div>
+          <div class="disp-acciones">
+            <button class="boton boton--relleno" id="dispCamAbrir" type="button">Abrir cámara</button>
+            <button class="boton" id="dispCamFoto" type="button" hidden>Tomar foto</button>
+            <button class="boton" id="dispCamDescargar" type="button" hidden>Descargar foto</button>
+            <button class="boton" id="dispCamCerrar" type="button" hidden>Detener cámara</button>
+          </div>
+        </article>
+
+        <article class="disp-tarjeta">
+          <div class="disp-tarjeta__cabecera">
+            <h3>Notificaciones</h3>
+            <span class="disp-badge" id="dispNotiBadge">Comprobando…</span>
+          </div>
+          <p>Recibe avisos del estudio y recordatorios de tus fechas importantes directamente en el sistema.</p>
+          <div class="disp-salida" id="dispNotiSalida" hidden></div>
+          <div class="disp-nota disp-nota--ayuda" id="dispNotiAyuda" hidden>
+            <strong>Este sitio tiene las notificaciones bloqueadas.</strong>
+            <ol>
+              <li>En Edge, pulsa el <strong>candado</strong> que está a la izquierda de la dirección.</li>
+              <li>Entra en <strong>Permisos para este sitio</strong>.</li>
+              <li>Cambia <strong>Notificaciones</strong> a <strong>Permitir</strong>.</li>
+              <li>Vuelve aquí y pulsa <strong>Recargar y comprobar</strong>.</li>
+            </ol>
+          </div>
+          <div class="disp-acciones">
+            <button class="boton boton--relleno" id="dispNotiBoton" type="button">Activar notificaciones</button>
+            <button class="boton" id="dispNotiProbar" type="button" hidden>Enviar prueba</button>
+            <button class="boton" id="dispNotiReintentar" type="button" hidden>Recargar y comprobar</button>
+          </div>
+        </article>
+
+        <article class="disp-tarjeta">
+          <div class="disp-tarjeta__cabecera">
+            <h3>Vibración</h3>
+            <span class="disp-badge" id="dispVibraBadge">Comprobando…</span>
+          </div>
+          <p>Confirma las acciones importantes con una vibración corta en los dispositivos compatibles.</p>
+          <div class="disp-acciones">
+            <button class="boton boton--relleno" id="dispVibraBoton" type="button">Probar vibración</button>
+          </div>
+        </article>
+
+        <article class="disp-tarjeta">
+          <div class="disp-tarjeta__cabecera">
+            <h3>Compartir</h3>
+            <span class="disp-badge" id="dispCompartirBadge">Comprobando…</span>
+          </div>
+          <p>Comparte la aplicación con el menú nativo del dispositivo o copia el enlace al portapapeles.</p>
+          <div class="disp-salida" id="dispCompartirSalida" hidden></div>
+          <div class="disp-acciones">
+            <button class="boton boton--relleno" id="dispCompartirBoton" type="button">Compartir AMORA STUDIO</button>
+          </div>
+        </article>
+
+        <article class="disp-tarjeta">
+          <div class="disp-tarjeta__cabecera">
+            <h3>Estado del dispositivo</h3>
+            <span class="disp-badge" id="dispEstadoBadge">En vivo</span>
+          </div>
+          <dl class="disp-datos">
+            <dt>Conexión</dt><dd id="dispConexion">—</dd>
+            <dt>Red</dt><dd id="dispRed">—</dd>
+            <dt>Batería</dt><dd id="dispBateria">—</dd>
+            <dt>Pantalla</dt><dd id="dispPantalla">—</dd>
+            <dt>Plataforma</dt><dd id="dispPlataforma">—</dd>
+          </dl>
+          <p class="disp-nota">La cámara, la ubicación y las notificaciones requieren HTTPS o localhost.</p>
+        </article>
+
+      </div>
+    </section>
+
   </main>
 
   <!-- ==================================================================
@@ -1309,6 +1430,7 @@
     })();
   </script>
   <script src="music-player.js"></script>
+<script src="dispositivo.js"></script>
 
 </body>
 </html>

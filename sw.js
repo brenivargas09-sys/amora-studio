@@ -1,7 +1,7 @@
 /* AMORA STUDIO · PWA OFFLINE-FIRST */
-const CACHE_NAME = 'amora-studio-cache-v59';
+const CACHE_NAME = 'amora-studio-cache-v61';
 const SHELL = [
-  './', './index.html', './styles.css', './app.js', './qrcode.js', './amora-integral.js', './manifest.json',
+  './', './index.html', './styles.css', './dispositivo.css', './app.js', './dispositivo.js', './qrcode.js', './amora-integral.js', './manifest.json',
   './invitacion.html', './invitacion.js', './music-player.js', './musica/piano-romantico.wav', './musica/vals-de-amor.wav', './musica/suave-recuerdo.wav', './musica/te-esperaba.m4a', './musica/todo-cambio.m4a', './musica/que-mas-puedo-pedir.m4a', './musica/banda-ms-solo-con-verte.mp4', './publica/index.html',
   './publica/estilos.css', './publica/styles.css', './publica/invitacion.html', './publica/invitacion.js',
   './icons/favicon.png', './icons/icon-192.png',
@@ -15,7 +15,7 @@ const SHELL = [
   './tienda/adorno-luminaria.jpg', './tienda/adorno-topper.jpg',
   './fotos/google-boda-1.jpg', './fotos/google-boda-2.jpg', './fotos/google-boda-3.jpg'
 ];
-const APP_CODE = new Set(['', 'index.html', 'styles.css', 'app.js', 'qrcode.js', 'manifest.json', 'invitacion.html', 'invitacion.js', 'amora-integral.js', 'music-player.js', 'publica-url.txt', 'login.html', 'panel-cliente.html', 'panel-admin.html', 'cuenta.css', 'cuenta-tema.js', 'api-service.js']);
+const APP_CODE = new Set(['', 'index.html', 'styles.css', 'dispositivo.css', 'app.js', 'dispositivo.js', 'qrcode.js', 'manifest.json', 'invitacion.html', 'invitacion.js', 'amora-integral.js', 'music-player.js', 'publica-url.txt', 'login.html', 'panel-cliente.html', 'panel-admin.html', 'cuenta.css', 'cuenta-tema.js', 'api-service.js']);
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
